@@ -5,7 +5,7 @@ tags: ["poesia"]
 draft: false
 ---
 
-![2026-11-16-Sansara-A-Mandala-do-Labirinto-e-da-Roda]({{ site.baseurl }}/images/2026-11-16-Sansara-A-Mandala-do-Labirinto-e-da-Roda)
+![2026-11-16-Sansara-A-Mandala-do-Labirinto-e-da-Roda]({{ site.baseurl }}/images/2026-11-16-Sansara-A-Mandala-do-Labirinto-e-da-Roda.jpg)
 
 A Mandala do Labirinto e da Roda
 
