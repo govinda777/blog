@@ -4,7 +4,7 @@
 <img src="./images/2023-08-10-Voce-tem-brio.png" height="50%" width="70%" alt="Unform" />
 </p>
 
-# 🌟 Bem-vindo ao Govindas Tech Talk! 🚀
+# 🌟 Bem-vindo ao Govindas Talk! 🚀
 
 [![Deploy Jekyll with GitHub Pages dependencies preinstalled](https://github.com/govinda777/blog/actions/workflows/jekyll-gh-pages.yml/badge.svg?branch=main&event=push)](https://github.com/govinda777/blog/actions/workflows/jekyll-gh-pages.yml)
 
@@ -15,42 +15,11 @@
 
 ![Licença](https://img.shields.io/github/license/govinda777/blog)
 
-Olá, exploradores do mundo tech! 🌍💻 Aqui é onde a tecnologia encontra a diversão. Prepare-se para uma jornada incrível pelo universo da programação, inovação e muito mais! 🎉👨‍💻
-
 ## 🤔 Por que se aventurar aqui?
 
+- **Poesias**: Junte-se a uma comunidade de entusiastas tech que adoram compartilhar e aprender! 🌟
 - **Dicas de Tecnologia Incríveis**: As últimas novidades do mundo tech com um toque de magia! 🧙‍♂️💻
 - **Tutoriais Interativos**: Aprenda com tutoriais que parecem mais uma aventura! 🚀
-- **Poesias**: Junte-se a uma comunidade de entusiastas tech que adoram compartilhar e aprender! 🌟
-
-## My-Competitors [Meus concorrentes]
-
-![./images/my-competitors.jpeg](./images/my-competitors.jpeg)
-
-```python
-
-tkinter.messagebox.askyes(title="[title]", message="""
-# [To many]
-
-# [Nassos, quantos]
-
-
-"""
-, **options)
-
-```
-:sweat_smile:
-
-> What do I have better than the my competitors? (No que eu sou melhor que os meus competidores?)
-
-![./images/better.jpeg](./images/better.jpeg)
-
-> I don't know, I don't like to compete. :) kkkkk
-
-
-> Não sei, não gosto de competir. :) kkkkk
-
-:joy:
 
 ## 🤝 Contribua para a Jornada
 
